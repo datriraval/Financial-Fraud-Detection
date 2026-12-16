@@ -1,0 +1,8 @@
+{
+    "model_name": "Random Forest",
+    "threshold": 0.4,
+    "threshold_selection": "Validation dataset",
+    "random_state": 42,
+    "n_estimators": 100,
+    "class_weight": "balanced"
+}
